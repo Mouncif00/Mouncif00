@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Mouncif belrhrib 👋
 
-<!--
-**Mouncif00/Mouncif00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering student at Final International University, North Cyprus.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- Python
+- JavaScript
+- laravel php
+- SQL
+- FastAPI
+- Git
+- ...
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- Backend Development & DevOps (SFWE477)
+- ...
+
+
+## 📌 Featured Projects
+- Project 1 — snakes and ladders game
+- Project 2 — ecom website using microservices
+- ...
+
+## 🔗 Connect With Me
+- Email: mouncif.belrhrib@final.edu.tr
